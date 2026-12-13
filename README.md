@@ -1,8 +1,3 @@
-Tag : v2.2.1
-Titre : VISION 2.2.1
-
---- Description (à coller) ---
-
 ## Télécharger
 
 | Ordinateur | Fichier |
